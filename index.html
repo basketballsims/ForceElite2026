@@ -1594,7 +1594,7 @@
         <a class="link-btn" href="https://coalitionbasketball.com/" target="_blank" rel="noopener">Download the Coalition App</a>
         <div class="block-title" style="margin-top:14px;">Game Weekends</div>
         <ul class="datelist">
-          <li class="datelist-item type-game"><div class="datelist-row"><span class="datelist-label"><span class="datelist-icon" data-static-icon="game"></span>Jan 9 &ndash; 10</span></div><div class="attend-slot" data-event-id="game-coalition-3"></div></li>
+          <li class="datelist-item type-game"><div class="datelist-row"><span class="datelist-label"><span class="datelist-icon" data-static-icon="game"></span>Jan 16 &ndash; 17</span></div><div class="attend-slot" data-event-id="game-coalition-3"></div></li>
           <li class="datelist-item type-game"><div class="datelist-row"><span class="datelist-label"><span class="datelist-icon" data-static-icon="game"></span>Jan 30 &ndash; 31</span></div><div class="attend-slot" data-event-id="game-coalition-4"></div></li>
           <li class="datelist-item type-game"><div class="datelist-row"><span class="datelist-label"><span class="datelist-icon" data-static-icon="game"></span>Feb 13 &ndash; 14</span></div><div class="attend-slot" data-event-id="game-coalition-5"></div></li>
           <li class="datelist-item type-game"><div class="datelist-row"><span class="datelist-label"><span class="datelist-icon" data-static-icon="game"></span>Mar 6 &ndash; 7</span></div><div class="attend-slot" data-event-id="game-coalition-6"></div></li>
@@ -1658,6 +1658,26 @@
 
     <div class="section-title">2026&ndash;27 Roster</div>
     <div class="note" style="margin:2px 2px 12px;">Tap a player to see their photo and coach's notes.</div>
+      <div class="roster-card" id="roster-p1">
+        <button class="roster-row" data-roster-toggle="p1">
+          <span class="roster-num">1</span>
+          <span class="roster-name">Isaiah Bulimaibau</span>
+          <span class="roster-height">6'2</span>
+          <span class="roster-chevron">&#9660;</span>
+        </button>
+        <div class="roster-detail">
+          <div class="roster-top-row">
+          <div class="roster-photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"></circle><path d="M5.5 21a6.5 6.5 0 0 1 13 0"></path></svg>
+            <span>Photo Coming Soon</span>
+          </div>
+          <div class="roster-note">
+            <div class="roster-note-text">a long athletic player full of potential with good size and quickness. Gets off the floor quickly and attacks the basket aggressively</div>
+            <div class="roster-note-comp"><span class="roster-note-comp-label">NBA Comp</span>Demar DeRozan meets Jalen Williams</div>
+          </div>
+          </div>
+        </div>
+      </div>
       <div class="roster-card" id="roster-p2">
         <button class="roster-row" data-roster-toggle="p2">
           <span class="roster-num">2</span>
@@ -2759,6 +2779,7 @@
 
   // --- Roster (for picking who's answering) ---------------------------------
   var ROSTER_PLAYERS = [
+    {id:'p1', num:1, name:'Isaiah Bulimaibau'},
     {id:'p2', num:2, name:'Ian McGaw'},
     {id:'p7', num:7, name:'Jonah Quintana'},
     {id:'p11', num:11, name:'Tyson Krasowski'},
@@ -2813,7 +2834,7 @@
     {id:'game-coalition-oct31', type:'game', title:'Coalition League vs Fundamentals First', sub:'@The Playground, Burlington (Court 2)', date:new Date(2026,9,31,17,15,0), badge:'Sat, Oct 31 · 5:15 PM'},
     {id:'game-coalition-nov1', type:'game', title:'Coalition League vs Oxford Attack', sub:'@TSS Athletic Centre, Mississauga (Court 3)', date:new Date(2026,10,1,13,0,0), badge:'Sun, Nov 1 · 1:00 PM'},
     {id:'game-guelph-nov1', type:'game', title:'Coalition League vs Guelph Gryphons', sub:'@TSS Athletic Centre, Mississauga', date:new Date(2026,10,1,18,30,0), badge:'Sun, Nov 1 · 6:30 PM'},
-    {id:'game-coalition-3', type:'game', title:'Coalition League', sub:'Game Weekend', dateStart:new Date(2027,0,9), dateEnd:new Date(2027,0,10), badge:'Jan 9 – 10'},
+    {id:'game-coalition-3', type:'game', title:'Coalition League', sub:'Game Weekend', dateStart:new Date(2027,0,16), dateEnd:new Date(2027,0,17), badge:'Jan 16 – 17'},
     {id:'game-coalition-4', type:'game', title:'Coalition League', sub:'Game Weekend', dateStart:new Date(2027,0,30), dateEnd:new Date(2027,0,31), badge:'Jan 30 – 31'},
     {id:'game-coalition-5', type:'game', title:'Coalition League', sub:'Game Weekend', dateStart:new Date(2027,1,13), dateEnd:new Date(2027,1,14), badge:'Feb 13 – 14'},
     {id:'game-coalition-6', type:'game', title:'Coalition League', sub:'Game Weekend', dateStart:new Date(2027,2,6), dateEnd:new Date(2027,2,7), badge:'Mar 6 – 7'},
